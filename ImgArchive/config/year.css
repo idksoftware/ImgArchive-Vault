@@ -1,0 +1,98 @@
+
+body {
+    background: gray;
+    font-family: Arial, sans-serif;
+    margin: 10px;
+}
+.responsive {
+   padding: 0 2px;
+   float: left;
+   width: 250px;
+}
+/* Outer box: square card */
+figure{
+    flex: 1 1 0;
+    min-width: 0;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: gray;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 10px solid gray;
+          
+}
+/* Image slot: whole image visible, no cropping, 10px white frame */
+figure img{
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    place-items: center;
+	border-radius: 10px;
+    background: gray;
+		 
+}
+figcaption{
+    flex: 0 0 auto;
+    padding: 5px 5px;
+    text-align: center;
+    color: black;
+}
+figure:hover{
+    filter: brightness(75%);
+}
+/* On narrow screens, stack so cards stay usable */
+@media(max-width: 600px) {
+    .landscape,
+    .portrait,
+    .square {
+        flex: 1 1 100%;
+        max-width: 420px;
+        margin: 0 auto;
+    }
+}
+    
+ .container{
+          position: relative;
+          text-align: center;
+          color: white;
+    }
+        div.container.hover{
+          filter: brightness(50%);
+    }
+        /* Bottom left text */
+        .bottom-left{
+          position: absolute;
+          bottom: 8px;
+          left: 16px;
+          color: white;
+    }
+        /* Top left text */
+        .top-left{
+          position: absolute;
+          top: 8px;
+          left: 16px;
+    }
+        /* Top right text */
+        .top-right{
+          position: absolute;
+          top: 8px;
+          right: 16px;
+    }
+        /* Bottom right text */
+        .bottom-right{
+          position: absolute;
+          bottom: 8px;
+          right: 16px;
+          font-size: small;
+    }
+        /* Centered text */
+        .centered{
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+    }
