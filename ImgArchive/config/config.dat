@@ -10,11 +10,11 @@
   Quiet=False
   Silent=False
   WWWOn=True
-  WorkspaceOn=False
+  WorkspaceOn=True
 [Global]
 [Logging]
   ConsoleLevel=STATUS
-  LogLevel=TRACE
+  LogLevel=STATUS
 [Master Archive]
   BackupOneEnabled=False
   BackupTwoEnabled=False
